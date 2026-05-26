@@ -1,0 +1,153 @@
+.navContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 1rem;
+  padding-block: 1.4rem;
+  border-bottom: 1px solid rgb(235, 232, 232);
+}
+.navContainer img{
+  width: 200px;
+  height: 150px;
+}
+
+@media screen and (min-width: 320px) and (max-width: 450px) {
+ .navContainer img{
+  width: 150px;
+  height: 100px;
+}
+}
+.navList > ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  padding-right: 1rem;
+}
+.navCall {
+  display: block;
+  padding-right: 2rem;
+}
+
+.navList > ul a,
+span {
+  text-decoration: none;
+  padding-inline: 5px;
+  padding-block: 4px;
+  border-radius: 6px;
+  font-size: 1.2rem;
+  white-space: nowrap;
+  color: black;
+}
+
+.parallelText {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  width: 100%;
+  flex-wrap: nowrap;
+  opacity: 0.6;
+  padding-block: 0.5rem;
+}
+.parallelText > .motionDiv {
+  display: flex;
+  text-transform: uppercase;
+  flex-wrap: nowrap;
+}
+.textContainer {
+  display: flex;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+.gradientText {
+  font-size: 1.2rem;
+  padding-inline: 2rem;
+  font-weight: bold;
+  text-align: center;
+  background: white;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  white-space: nowrap;
+}
+.logo {
+  width: 70px;
+  height: auto;
+}
+.navbar {
+  background-color: #7461d6;
+  overflow: hidden;
+  padding: 0.7rem;
+  white-space: nowrap;
+}
+.slide {
+  display: inline-block;
+  animation: 6s slide infinite linear;
+}
+.slide span {
+  padding-inline: 2rem;
+  color: #fff;
+}
+
+.menuIcon {
+  display: none;
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+@media (max-width: 960px) {
+  .navList {
+    display: none;
+  }
+
+  .navCall {
+    display: none;
+  }
+
+  .menuIcon {
+    display: inline-block;
+  }
+}
+
+@media (max-width: 700px) {
+  .navContainer {
+    padding-inline: 1.8rem;
+  }
+  .logo {
+    width: 68px;
+    height: 80px;
+  }
+}
+
+.dropdown {
+  position: absolute;
+  top: 60px;
+  width: max-content;
+  padding: 8px;
+  padding-block: 10px;
+
+  background-color: white;
+  z-index: 10;
+  border-radius: 0.25rem;
+  border-top: 2px solid red;
+
+  ul {
+    list-style: none;
+    display: grid;
+    gap: 8px;
+
+    li:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.navlink {
+  position: relative;
+}

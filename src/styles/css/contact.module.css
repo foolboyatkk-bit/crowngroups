@@ -1,0 +1,172 @@
+.contactSection {
+  display: flex;
+  justify-content: center;
+  overflow-x: hidden;
+}
+
+.wrapper {
+  display: flex;
+  gap: 4rem;
+  margin-block: 2rem;
+  flex-wrap: wrap-reverse;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-block: 1.5rem;
+  /* Fluid typography: Min 1rem on mobile, scales with viewport, Max 1.2rem on desktop */
+  font-size: clamp(1rem, 2vw, 1.2rem); 
+}
+
+.contact h1 {
+  /* Fluid typography: Min 1.8rem, scales, Max 2.5rem */
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+  text-align: center;
+  padding-block: 0.6rem;
+}
+
+.content h2 {
+  font-size: clamp(2rem, 2.3vw, 4rem);
+}
+
+.content p {
+  width: min(90vw, 45ch);
+  font-size: clamp(1rem, 1.3vw, 3rem);
+  padding-block: 1rem;
+}
+
+.contactForm {
+  padding-inline: clamp(1.5rem, 4vw, 3rem); /* Responsive padding */
+  padding-block: 3rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  border-radius: 9px;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  background-color: #fff;
+}
+
+.contactForm form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contactForm > img {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+}
+
+.contactForm button {
+  background-color: black;
+  border-radius: 7px;
+  padding-inline: 15px;
+  padding-block: 10px;
+  color: white;
+  outline: none;
+  border: none;
+  font-size: 1rem;
+}
+
+.submitButton {
+  display: flex;
+  justify-content: flex-end;
+  margin-right: 2rem;
+}
+
+.contactForm button:focus {
+  border: 1px solid black;
+}
+
+.map {
+  height: clamp(300px, 50vh, 500px); /* Responsive map height */
+  margin: clamp(1rem, 5vw, 4rem); /* Responsive margins */
+}
+
+.map iframe {
+  width: 100%;
+  border-radius: 9px;
+  height: 100%;
+  border: none;
+}
+
+.homeContactImgs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.homeContactImgs img:nth-child(1) {
+  width: 200px;
+  height: 200px;
+  margin-top: -3rem;
+}
+
+.homeContactImgs img:nth-child(2) {
+  width: 500px;
+  height: 300px;
+  object-fit: cover;
+  margin-top: -6rem;
+}
+
+.address {
+  display: grid;
+  margin-left: 2rem;
+  /* Fixed the 1px bug and made it fluid */
+  font-size: clamp(0.95rem, 1.8vw, 1.1rem); 
+}
+
+.address .phone_address {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.address-wrapper {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap; /* Important: Allows the two addresses to stack on mobile */
+}
+
+.exam_center {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2rem;
+  text-align: center; /* Keeps text centered on mobile */
+}
+
+/* Changed h6 to h3 because your React component uses <h3>Chennai Branch</h3> */
+.exam_center h3 {
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 990px) {
+  .wrapper {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .contactForm {
+    flex-direction: column;
+    align-items: center;
+    margin-inline: 1rem;
+  }
+  .address {
+    margin-left: 0; /* Centers address better on mobile */
+  }
+  .address-wrapper {
+    flex-direction: column; /* Stacks the columns neatly on phones */
+    align-items: center;
+    text-align: center;
+    gap: 3rem;
+  }
+  .address .phone_address, .flex {
+    justify-content: center; /* Centers the phone number flexbox on mobile */
+  }
+}

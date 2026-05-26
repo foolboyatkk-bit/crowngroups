@@ -1,0 +1,165 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 400;
+}
+
+.about p {
+  font-size: 1.1rem;
+}
+
+.aboutUsSection {
+  max-width: 1200px;
+  margin-inline: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  justify-content: space-around;
+  padding-block: 2rem;
+}
+.aboutUs_Content {
+  width: min(90vw, 60ch);
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+
+  h3 {
+    font-weight: bold;
+    font-size: var(--fs-small);
+  }
+}
+.aboutUsContent h2 {
+  font-size: 2.5rem;
+}
+
+.about img {
+  width: 510px;
+  aspect-ratio: 4/4;
+  border-radius: 12px;
+  object-fit: cover;
+}
+.aboutUsContent p {
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.cardContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+.card {
+  max-width: 350px;
+  min-height: 280px;
+  padding-inline: 2rem;
+  padding-block: 1rem;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 20px 25px -5px,
+    rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.6em;
+  border-radius: 12px;
+  border: 1px solid gray;
+}
+.card h4 {
+  font-size: 2rem;
+}
+.whyContainer {
+  max-width: 90%;
+  margin-inline: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  min-height: 70vh;
+  padding-block-end: 3rem;
+
+  img {
+    width: 500px;
+    object-fit: cover;
+  }
+}
+.whyContent {
+  width: min(90vw, 68ch);
+  padding-block: 1rem;
+  text-wrap: pretty;
+  font-size: 1.1rem;
+
+  h3 {
+    font-size: var(--fs-small);
+  }
+
+  li {
+    list-style: none;
+  }
+
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    padding-block: 1rem;
+
+    .title {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+
+      span {
+        font-size: 1.2rem;
+        font-weight: bold;
+      }
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  .aboutUsSection {
+    flex-direction: column;
+    padding-inline: 2rem;
+    align-items: center;
+  }
+  .whyContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.aboutHero {
+  position: relative;
+  padding-block: 14rem;
+  display: flex;
+  justify-content: center;
+
+  img {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.6);
+    z-index: -1;
+  }
+
+  .about_hero_content {
+    z-index: 2;
+
+    h1 {
+      font-size: 6rem;
+      color: white;
+    }
+  }
+}
+
+.about_content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}

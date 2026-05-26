@@ -1,0 +1,105 @@
+/* lighting.css */
+.lighting-container {
+    padding: 20px;
+  }
+  
+  .fle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 20px;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  .fle1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 20px;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  
+  .photo {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 30px;
+    object-fit: cover;
+  }
+  
+  .text-container {
+    max-width: 600px;
+  }
+  
+  .para {
+    padding: 10px;
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 1.6;
+  }
+  
+  .font {
+    font-size: 24px;
+    font-weight: 300;
+    padding: 20px;
+    list-style: none;
+  }
+  
+  .topic {
+    font-size: 28px;
+    font-weight: 600;
+    /* margin-bottom: 15px; */
+  }
+  
+  @media screen and (max-width: 1024px) {
+    .fle {
+      flex-direction: column;
+      /* text-align: center; */
+    }
+    .photo {
+      width: 80%;
+      max-width: 90%;
+    }
+    .para {
+      font-size: 20px;
+    }
+    .font {
+      font-size: 20px;
+    }
+  }
+  
+  @media screen and (max-width: 768px) {
+    .fle1 {
+      flex-direction:column-reverse
+      /* text-align: center; */
+    }
+    .photo {
+      width: 800px;
+    }
+    .para {
+      font-size: 18px;
+    }
+    .font {
+      font-size: 18px;
+    }
+    .topic {
+      font-size: 24px;
+      margin-left: 15px;
+    }
+  }
+  
+  @media screen and (max-width: 480px) {
+    .topic {
+      font-size: 20px;
+    }
+    .para {
+      font-size: 16px;
+    }
+    .font {
+      font-size: 16px;
+    }
+  }
+  

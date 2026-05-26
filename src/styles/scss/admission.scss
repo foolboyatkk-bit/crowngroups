@@ -1,0 +1,187 @@
+@use "./mixins.scss" as *;
+
+.admission-container {
+  .hero-img-container {
+    @include hero-img-container;
+  }
+
+  @media screen and (max-width: 768px) {
+    .content{
+      align-self: center;
+      font-size: 10px;
+    }
+
+  }
+
+  .details {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-block: 2rem;
+
+    img {
+      width: 600px;
+      object-fit: cover;
+      border-radius: 0.25rem;
+    }
+    .details-content {
+      width: min(600px, 90vw);
+
+      h2 {
+        padding-block: 1rem;
+        font-size: var(--fs-small);
+        text-transform: uppercase;
+      }
+      .para-container {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+  }
+ 
+
+  .courses {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-block: 5rem;
+
+    .section{
+      display:flex;
+       justify-content:center;  
+       gap:5rem;
+    }
+    .color-bg{
+      background-color: 	 #d1d1e0;
+      padding: 40px;
+    }
+
+    h4 {
+      font-size: 45px;
+    }
+    p {
+      font-size: 1.9rem;
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+
+    .details {
+      flex-direction: column;
+
+      img{
+        width: 400px;
+        align-self: center;
+      }
+      
+    }
+    .para-container{
+      margin: 10px;
+      align-self: center;
+      justify-content: center;
+    }
+    .details-content {
+      h2 {
+        margin: 10px;
+      }
+    }
+    .section{
+      flex-direction: column;
+    }
+
+  }
+
+  .bg-container {
+    min-height: 50vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: rem;
+    align-items: center;
+    margin-block: 0.5rem;
+
+    .card {
+      width: min(400px, 90vw);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      gap: 0.2rem;
+      text-align: center;
+      padding-inline: 3rem;
+      border-right: 1px solid white;
+
+      &:last-child {
+        border-right: none;
+      }
+
+      h3 {
+        font-size: 1.3rem;
+        text-transform: uppercase;
+      }
+    }
+  }
+  @media screen and (max-width: 768px) {
+
+    .bg-container {
+      height: 850px;
+      flex-direction:column;
+      padding: 10px;
+      .card{
+        // border-bottom: 1px solid white;
+        border-right: none;
+        margin-top: 10px;
+      }
+    }
+  }
+
+  .evaluate {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .evaluate-image {
+    width: 600px;
+    border-radius: 10px;
+  }
+
+  .evaluate-content {
+    width: min(600px, 90vw);
+  }
+
+  .evaluate-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+  }
+
+  .evaluate-text {
+    margin-top: 10px;
+    color: #555;
+  }
+
+  .evaluate-list {
+    margin-top: 15px;
+    list-style-type: disc;
+    padding-left: 20px;
+    color: #444;
+  }
+}
+
+@media screen and (max-width: 768px) {
+
+  .evaluate {
+    flex-direction:column;
+    padding: 10px;
+    
+  }
+}

@@ -1,0 +1,13 @@
+services:
+ fireandsafety_frontend_container:
+    build: .
+    container_name: fireandsafety_frontend_container
+    image:  fireandsafety_frontend_container
+    restart: always
+    networks:
+      - app-net
+    ports:
+      - "8002:8002"
+networks:
+  app-net:
+    external: true

@@ -1,0 +1,607 @@
+@media (max-width: 450px) {
+  .counterWrapper {
+    display: block;
+  }
+}
+
+@media (max-width: 1060px) {
+  .RowreversePortfolio {
+    flex-direction: column !important;
+    align-items: center;
+  }
+  .row {
+    flex-direction: column !important;
+    align-items: center;
+  }
+  .homeContact {
+    flex-direction: column;
+  }
+}
+
+/* ================
+   hero section
+================== */
+
+.heroContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+
+  @media (max-width: 800px) {
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    margin-top: 2rem;
+  }
+}
+
+.heroContent {
+  width: min(62ch, 90vw);
+  display: grid;
+  gap: 0.5rem;
+
+  & p {
+    font-size: 1rem;
+    text-align: left;
+    text-wrap: pretty;
+    font-weight: 400;
+    width: min(55ch, 90vw);
+  }
+}
+.heroContent h1 {
+  font-size: clamp(1.5rem, 2.2vw, 4rem);
+  font-weight: 500;
+  text-wrap: pretty;
+}
+/* @ */
+
+.heroImg img {
+  width: 500px;
+  aspect-ratio: 1;
+  object-fit: contain;
+  animation: up-down 3s ease-in-out infinite;
+
+  @media (max-width: 600px) {
+    width: 400px;
+  }
+}
+
+.herobutton {
+  justify-self: end;
+  padding-right: 10rem;
+
+  @media (max-width: 600px) {
+    justify-self: center;
+    padding-right: 0;
+    padding-top: 0.7rem;
+  }
+}
+.herobutton a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.herobutton button {
+  all: unset;
+  background-color: hsl(250, 53%, 56%);
+  border-radius: 9px;
+  padding: 0.4rem;
+  outline-color: transparent;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.herobutton button:hover {
+  background-color: hsl(250, 68%, 35%);
+  transform: scale(1.1);
+}
+
+@keyframes up-down {
+  0% {
+    transform: translateY(-30px);
+  }
+  50% {
+    transform: translateY(30px);
+  }
+  100% {
+    transform: translateY(-30px);
+  }
+}
+
+/* ======
+  Homepost
+=====*/
+
+.post {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding-inline: 2rem;
+  padding-block: 0.5rem;
+}
+.post img {
+  border-radius: 5px;
+  width: 400px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.hamburgContainer {
+  position: absolute;
+  inset: 0;
+  z-index: 99;
+  /* background-color: #000;  <--- REMOVE THIS LINE */
+  /* color: white !important; <--- REMOVE THIS LINE */
+  width: 100%;
+  height: 100%;
+  transform-origin: top;
+  overflow: hidden;
+  background-color: white; /* Set to your theme's light background instead */
+}
+
+.hamburgLinks {
+  list-style: none;
+  text-decoration: none;
+  color: black; /* <--- AND HERE */
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  cursor: pointer;
+}
+
+.hamburgLinks:hover {
+  transition: all 0.2s ease;
+  text-decoration: underline;
+}
+
+.hamburgTitle {
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 1.5rem;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+.hamburgLinksContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  margin-block: auto;
+  overflow: hidden;
+  padding-bottom: 4rem;
+  gap: 1rem;
+}
+
+.portfolio {
+  padding-block: 2rem;
+  position: relative;
+  z-index: 999;
+  display: grid;
+  gap: 1rem;
+
+  @media (max-width: 700px) {
+    gap: 2.5rem;
+  }
+}
+
+.portfolioSection {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  gap: 4rem;
+  padding-inline: 1rem;
+
+  @media (max-width: 700px) {
+    gap: 0.8rem;
+    min-height: 65vh;
+  }
+}
+.portfolioSection p {
+  width: min(90vw, 50ch);
+}
+.portfolioSection img {
+  width: 400px;
+  aspect-ratio: 1;
+  border-radius: 9px;
+  object-fit: cover;
+}
+
+.portfolioHeader {
+  position: sticky;
+  top: 0;
+  right: 0;
+  left: 0;
+  padding-top: 1rem;
+  z-index: 9999;
+  background-color: rgb(0, 0, 0);
+}
+
+.portfolioHeader h2 {
+  font-size: 2rem;
+  color: orange;
+  text-align: center;
+}
+
+.portfolioContent {
+  display: grid;
+}
+.portfolioContent h2 {
+  font-size: clamp(2rem, 2.5vw, 5rem);
+  color: rgb(157, 65, 197);
+  font-weight: 500;
+}
+.portfolioContent p {
+  line-height: 2;
+  text-wrap: pretty;
+  font-size: clamp(1rem, 1.3vw, 3rem);
+}
+.homeImg {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.navbar {
+  position: absolute;
+  top: 0;
+  right: 120px;
+  z-index: 99;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 3rem;
+  margin-top: 3.5rem;
+}
+.navbar ul li a {
+  font-size: 1.3rem;
+  color: white;
+  text-decoration: none;
+}
+.navbar ul li a:hover {
+  transition: all 0.4s ease;
+  scale: 1.3;
+}
+
+.starsContainer {
+  width: 100%;
+  height: 100vh;
+  inset: 0;
+  background-color: #000000;
+  overflow: hidden;
+}
+
+/* Marquee styles */
+.marquee {
+  --gap: 1rem;
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  user-select: none;
+  gap: var(--gap);
+  /* border: 2px dashed lightgray; */
+}
+
+.marqueeContent {
+  flex-shrink: 0;
+  display: flex;
+  justify-content: space-around;
+  gap: var(--gap);
+  min-width: 100%;
+}
+
+.marqueeContent img {
+  max-width: 200px;
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+
+  @media (max-width: 600px) {
+    max-width: 130px;
+    height: 130px;
+  }
+}
+
+.marqueeContent > * {
+  flex: 0 0 auto;
+  color: white;
+  margin: 2px;
+  padding: 1rem 1rem;
+  border-radius: 0.25rem;
+  text-align: center;
+}
+
+.marqueeItem {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.marquee ul {
+  padding-left: 0;
+}
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+
+@keyframes scroll-reverse {
+  from {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.enableAnimation .marqueeContent {
+  animation: scroll 15s linear infinite;
+}
+.marquee:hover .marqueeContent {
+  animation-play-state: paused;
+}
+.enableAnimationReverse .marqueeContent {
+  animation: scroll-reverse 35s linear infinite;
+}
+
+.homeContact {
+  max-width: 1200px;
+  /* min-height: 100vh; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-inline: auto;
+  gap: 3rem;
+  color: #fff;
+  overflow: hidden;
+  padding-bottom: 3rem;
+}
+
+.homeContent p {
+  width: min(50ch, 90vw);
+}
+
+.chatIcons {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2rem;
+  position: fixed;
+  bottom: 50px;
+  left: 20px;
+  z-index: 9999;
+}
+.phone {
+  animation: infiniteScale 1s infinite ease-in-out;
+}
+.whatsapp {
+  animation: infiniteScale 1.5s infinite ease;
+}
+
+@keyframes infiniteScale {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.chatIcons .phone:hover {
+  cursor: pointer;
+  transform: scale(1.2);
+}
+.chatIcons .whatsapp:hover {
+  cursor: pointer;
+  transform: scale(1.2);
+}
+
+.chatbot img:hover {
+  transform: scale(1.2);
+}
+.chatBotContainer {
+  max-width: 350px;
+  width: 100%;
+  height: 500px;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #fff;
+  z-index: 999999;
+  border-radius: 9px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px,
+    rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+}
+.chatbotHead {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 1rem;
+  /* gap: 1.2rem; */
+}
+.chatbotHead svg:nth-child(1),
+svg:nth-child(2) {
+  cursor: pointer;
+}
+.chatContainer {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scroll-behavior: smooth;
+}
+.chatbotInputContainer {
+  margin-bottom: 1rem;
+}
+
+.chatbotInputs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding-inline: 1rem;
+  padding-top: 10px;
+}
+.chatbotInputs input {
+  flex: 1;
+  font-size: 1rem;
+  padding: 6px;
+  border-radius: 9px;
+  outline: none;
+  border: 1px solid gray;
+}
+.chatbotChats {
+  width: 100%;
+  height: 100vh;
+  border: 1px solid black;
+}
+
+.botTextContainer {
+  width: 100%;
+}
+.botText {
+  width: 30ch;
+  margin-left: 10px;
+  padding: 1rem;
+  border: 1px dotted gray;
+  border-radius: 12px;
+  text-wrap: pretty;
+}
+.customerText {
+  max-width: 30ch;
+  margin-right: 10px;
+  padding: 1rem;
+  border: 1px dotted gray;
+  border-radius: 12px;
+  text-wrap: pretty;
+  background-color: #0071ff;
+  color: white;
+}
+.customerTextContainer {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+.chatbot {
+  width: 120px;
+  height: 60px;
+  position: fixed;
+  border-radius: 12px;
+  right: 10px;
+  bottom: 40px;
+  cursor: pointer;
+  z-index: 9999;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: width 0.3s ease-in-out;
+  overflow: hidden;
+}
+
+.chatbot:hover {
+  width: 350px;
+}
+
+.chatbot img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+.chatbot p {
+  white-space: nowrap;
+  font-size: 16px;
+  margin: 0;
+  color: #000;
+}
+
+.RowreversePortfolio {
+  flex-direction: row-reverse;
+}
+.row {
+  flex-direction: row;
+}
+
+@keyframes scroll-reveal {
+  to {
+    background-size: 100% 100%;
+  }
+}
+
+.menuIcon {
+  display: none;
+}
+
+.menuIcon svg {
+  color: white;
+}
+
+@media (max-width: 960px) {
+  .navList {
+    display: none !important;
+  }
+  .menuIcon {
+    display: inline-block;
+  }
+  .navbar {
+    top: 80px;
+    right: 60px;
+  }
+  .chatbot {
+    right: 0;
+    width: max-content;
+  }
+}
+
+.whatsappIcon {
+  position: fixed;
+  left: 20px;
+  bottom: 40px;
+  z-index: 9999;
+  display: grid;
+  gap: 2rem;
+}
+
+.whatsappIcon img {
+  width: 40px;
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  animation: bounce 1s infinite ease-in-out;
+  z-index: 50;
+
+  &:hover {
+    transform: scale(1.2);
+  }
+
+  @media (max-width: 550px) {
+    width: 35px;
+  }
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.3);
+  }
+}

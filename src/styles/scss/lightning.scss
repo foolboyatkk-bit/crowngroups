@@ -1,0 +1,24 @@
+@use  "./mixins.scss" as *;
+
+.lightning {
+  .hero-img-container {
+    @include hero-img-container;
+  }
+
+  .details {
+    width: min(1100px, 90vw);
+    margin: 0 auto;
+    text-align: center;
+    margin-block: 1rem;
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  h1 {
+    font-size: var(--fs-small);
+    text-transform: uppercase;
+  }
+  p {
+    font-size: 1.3rem;
+  }
+}
